@@ -21,3 +21,13 @@ disablemodule:
 目前支持`sqlite3`,`mysql`
 如果需要支持其他的数据库请反馈
 
+## 奥运信息查询为啥报错？
+这个功能需要使用到docker
+```
+docker pull idocking/go-wkhtmltox:latest
+docker run -it -d -p 8080:8080 idocking/go-wkhtmltox:latest ./go-wkhtmltox run
+```
+然后在config中
+```
+htmltoimgurl: http://127.0.0.1:8080/v1/convert
+```
