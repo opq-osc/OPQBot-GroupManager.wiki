@@ -5,5 +5,6 @@
     * [**关于本程序的内存占用问题**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/FAQ#%E5%85%B3%E4%BA%8E%E6%9C%AC%E7%A8%8B%E5%BA%8F%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E9%97%AE%E9%A2%98)
     * [**关于数据库支持的类型**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/FAQ#%E5%85%B3%E4%BA%8E%E6%95%B0%E6%8D%AE%E5%BA%93%E6%94%AF%E6%8C%81%E7%9A%84%E7%B1%BB%E5%9E%8B)
     * [**奥运信息查询为啥报错**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/FAQ#%E5%A5%A5%E8%BF%90%E4%BF%A1%E6%81%AF%E6%9F%A5%E8%AF%A2%E4%B8%BA%E5%95%A5%E6%8A%A5%E9%94%99)
+    * [**如何禁用模块**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/FAQ#%E5%A6%82%E4%BD%95%E7%A6%81%E7%94%A8%E6%A8%A1%E5%9D%97)
 ## 开发者
 * [**写给开发者的**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/%E5%86%99%E7%BB%99%E5%BC%80%E5%8F%91%E8%80%85%E7%9A%84%E8%AF%9D)
