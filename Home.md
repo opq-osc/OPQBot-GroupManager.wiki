@@ -1,1 +1,2 @@
-Welcome to the OPQBot-GroupManager wiki!
+OPQBot-GroupManager Wiki
+请查看导航栏👉
