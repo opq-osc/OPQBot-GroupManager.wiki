@@ -31,3 +31,21 @@ docker run -it -d -p 8080:8080 idocking/go-wkhtmltox:latest ./go-wkhtmltox run
 ```
 htmltoimgurl: http://127.0.0.1:8080/v1/convert
 ```
+
+## 如何禁用模块
+在配置文件中的`disablemodule`配置项，配置如下
+```
+disablemodule:
+    - Setu姬
+```
+目前有的模块:
+|模块名称|备注|
+|-|-|
+|Bili订阅姬||
+|梗查询和疫情订阅||
+|Github订阅姬||
+|群管理插件|尽量不要禁用本模块，因为有许多模块依赖于本模块|
+|Setu姬||
+|淘宝买家秀||
+|词云生成|低内存用户尽量禁用本模块，内存占用会达到`200MB`左右|
+
