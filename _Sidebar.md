@@ -1,5 +1,6 @@
 ## 普通用户
 * [**FAQ**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/FAQ)(从这里开始)
+    * [**入门教程**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
     * [**Web面板登录报错**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/FAQ#web%E9%9D%A2%E6%9D%BF%E7%99%BB%E5%BD%95%E6%8A%A5%E9%94%99)
     * [**setu姬如何使用**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/%E5%86%99%E7%BB%99%E5%BC%80%E5%8F%91%E8%80%85%E7%9A%84%E8%AF%9D)
     * [**关于本程序的内存占用问题**](https://github.com/opq-osc/OPQBot-GroupManager/wiki/FAQ#%E5%85%B3%E4%BA%8E%E6%9C%AC%E7%A8%8B%E5%BA%8F%E7%9A%84%E5%86%85%E5%AD%98%E5%8D%A0%E7%94%A8%E9%97%AE%E9%A2%98)
